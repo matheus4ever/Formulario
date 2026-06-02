@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Exemplo </title>
+    <link rel="stylesheet" href="style.css">
+        <link href="https://cdn.jsdelivr.net/npm/froala-editor@latest/css/froala_editor.pkgd.min.css" rel="stylesheet" type="text/css" />
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/froala-editor@latest/js/froala_editor.pkgd.min.js">
+    </script>
+    </head>
+
+<body>
+    <form action="/submit" method="POST">
+        <form action="/submit" method="POST">
+    <h3>Cadastre-se </h3>
+
+    <div class="form-group">
+        <label for="nome">Nome: </label>
+        <input type="text" id="nome" placeholder="Nome Completo..." name="nome">
+        </div>
+
+    <div class="form-group">
+        <label for="nome">CPF Completo: </label>
+        <input type="text" id="cpf" placeholder="000.000.000-0" name="cpf">
+        </div>
+    
+    <div class="form-group">
+    <label for="selecaoCor">Cor Favorita:</label>
+    <input type="color" id="selecaoCor" value="#ff0000">
+    </div>
+
+    <div class="form-group">
+        <label for="nome">Telefone: </label>
+        <input type="text" id="telefone" placeholder="(00) 99999-9999" name="telefone">
+        </div>
+
+    <div class="form-group">
+        <label for="data_nascimento">Data de Nascimento: </label>
+        <input id="data_nascimento" type="date" name="data_nascimento">
+        </div>
+
+    <div class="form-group">
+        <label for="email">Email: </label>
+        <input type="email" placeholder="fulano@gmail.com" id="email" name="email">
+        </div>
+
+    <div class="form-group">
+        <label>Habilidades: </label>
+
+        <label for="html">
+            <input type="checkbox" id="html" name="habilidades" value="HTML">HTML
+        </label>
+
+        <label for="css">
+            <input type="checkbox" id="css" name="habilidades" value="CSS">CSS
+        </label>
+
+        <label for="js">
+            <input type="checkbox" id="js" name="habilidades" value="JS">JavaScript
+        </label>
+        </div>
+
+    <div class="form-group">
+        <label for="pais">País: </label>
+
+        <select id="pais" name="pais">
+                <option value="br">Brasil </option>
+                <option value="us">Estados Unidos </option>
+                <option value="uk">Reino Unido </option>
+                <option value="fr">França </option>
+                <option value="de">Alemanha </option>
+        </select>
+        </div>
+
+    <div class="form-group">
+        <label for="comentarios">Comentários: </label><br>  
+        <textarea id="comentarios" name="comentarios"> </textarea>
+        </div>
+
+    <div class="form-group">
+        <button type="submit">Enviar </button>
+        </div>
+
+        </form>
+        <script>
+                new FroalaEditor('textarea')
+            </script>
+    </form>
+</body>
+
+</html>
